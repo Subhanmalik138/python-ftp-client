@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ftpclient"
+version = "1.0.0"
+description = "PyFTP — zero-dependency FTP client CLI (RFC 959)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Subhan Malik", email = "subhan138malik@gmail.com"}]
+keywords = ["ftp", "rfc959", "cli", "file-transfer"]
+
+[project.scripts]
+pyftp = "ftpclient.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
